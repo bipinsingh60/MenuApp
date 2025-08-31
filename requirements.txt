@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+alembic
+pydantic
+python-multipart
+pillow
+httpx
+pytesseract
+google-cloud-vision
+python-dotenv
+openai
+celery
+redis
